@@ -1,0 +1,26 @@
+{
+  "name": "pgsql",
+  "version": "1.0.0",
+  "description": "",
+  "private": true,
+  "main": "index.js",
+  "scripts": {
+    "up": "docker compose up -d",
+    "down": "docker compose down",
+    "start": "docker compose start",
+    "stop": "docker compose stop",
+    "dev": "./node index.js",
+    "sql": "docker exec -it learn_sql psql -U dev -d test_db"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "^11.15.1",
+      "onFail": "download"
+    }
+  },
+  "type": "module"
+}

@@ -1,0 +1,6 @@
+.env
+node_modules/
+.vscode/
+data/
+commands.md
+setup.md
