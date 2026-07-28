@@ -44,6 +44,46 @@
 
 -- SELECT * FROM ipl_players WHERE player_team = 'MI';
 
+--SELECT player_name,player_nickname, auction_price_crores FROM ipl_players WHERE auction_price_crores > 10;
+
+-- Logical Operators (AND, OR)
+--SELECT * FROM ipl_players WHERE player_wickets_taken > 10 AND player_role = 'Allrounder';
+--SELECT * FROM ipl_players WHERE player_team = 'MI' OR player_team = 'GT';
+
+
+--Pattern Matching
+--SELECT * FROM ipl_players WHERE player_name LIKE '_a%'; --Match that player whose name 3rd letter is `a`.It's case sensitive ILIKE:-case In-sensitive 
+
+
+--SELECT * FROM ipl_players WHERE player_team IN ('RCB', 'CSK', 'LSG', 'RR');
+
+--SELECT * FROM ipl_players WHERE auction_price_crores BETWEEN 10 AND 15;
+
+-- SELECT * FROM ipl_players WHERE player_team != 'MI';
+--SELECT * FROM ipl_players WHERE player_team <> 'MI';
+
+--sorting
+
+--SELECT player_name, player_nickname, auction_price_crores 
+--FROM ipl_players 
+--ORDER BY auction_price_crores DESC;
+
+--SELECT player_name, player_nickname, player_team, auction_price_crores 
+--FROM ipl_players 
+--ORDER BY player_team ASC, auction_price_crores DESC;
+
+--Pagination
+--SELECT player_name, player_nickname, player_team, auction_price_crores
+--FROM ipl_players
+--ORDER BY auction_price_crores DESC
+--LIMIT 3; --It will only fetch 3 rows after sorting OFFSET=0
+
+
+SELECT player_name, player_nickname, player_team, auction_price_crores
+FROM ipl_players
+ORDER BY auction_price_crores DESC
+LIMIT 3 OFFSET 3; --It will first see for the OFFSET and skip them fetch according to limit
+
 
 -- DELETE FROM ipl_players
 -- WHERE player_id NOT IN (
