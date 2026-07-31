@@ -23,3 +23,53 @@ ALTER TABLE students -- REMOVE OR ADD SOMETHING (UPDATE)
 ADD COLUMN batch_name VARCHAR(50) DEFAULT 'web dev 2026'
 
 --DDL(DATA DEFINITION LANGUAGE): IT'S A LANGUAGE WHICH WE USE TO DEFINE THE STRUCTURE IN A SQL DATABASE
+
+
+
+
+-- CREATE TABLE IF NOT EXISTS products(
+-- product_id SERIAL PRIMARY KEY,
+-- product_name VARCHAR(50) NOT NULL,
+-- category VARCHAR(50) NOT NULL,
+-- price INT,
+-- origin VARCHAR(50) NOT NULL
+-- );
+
+
+-- CREATE TABLE IF NOT EXISTS sales(
+-- sale_id SERIAL PRIMARY KEY,
+-- quantity INT NOT NULL,
+-- sale_date DATE,
+
+-- product_id INT REFERENCES products(product_id)
+-- );
+
+INSERT INTO products (product_name, category, price, origin) VALUES 
+('Ice Cream', 'Food', 2.50, 'India'),
+('Pizza Margherita', 'Food', 12.00, 'Italy'),
+('Sushi', 'Food', 18.75, 'Japan'),
+('T-Shirt', 'Clothing', 25.00, 'USA'),
+('Jeans', 'Clothing', 60.00, 'Argentina'),
+('Coffee', 'Beverages', 5.00, 'France'),
+('Juice', 'Beverages', 5.00, 'Colombia');
+
+
+
+INSERT INTO sales (product_id, quantity, sale_date ) VALUES
+(1, 2, '2025-07-18'),
+(2, 3, '2025-02-13'),
+(6, 10, '2025-06-08'),
+(5, 8, '2025-01-10'),
+(2, 1, '2025-05-15');
+
+
+ 
+ 
+ 
+ 
+   
+      
+    
+      
+         
+      
