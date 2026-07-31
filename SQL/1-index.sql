@@ -64,9 +64,33 @@ INSERT INTO sales (product_id, quantity, sale_date ) VALUES
 
 
  
- 
- 
- 
+ --inner join
+
+ SELECT *
+FROM products
+INNER JOIN sales
+  ON products.product_id = sales.product_id;
+
+
+--full outer join
+ SELECT *
+FROM products
+FULL OUTER JOIN sales
+  ON products.product_id = sales.product_id;
+
+  --left join
+  SELECT *
+FROM products
+LEFT JOIN sales
+  ON products.product_id = sales.product_id;
+
+  --right join
+  SELECT *
+FROM products
+RIGHT JOIN sales
+  ON products.product_id = sales.product_id;
+
+
    
       
     
