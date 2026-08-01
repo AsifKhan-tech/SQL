@@ -91,7 +91,27 @@ RIGHT JOIN sales
   ON products.product_id = sales.product_id;
 
 
-   
+   --To view more details about table
+
+database=> \c table_name
+
+--If you have created table before without describing any column.
+
+ALTER TABLE table_name ADD COLUMN column_name data_type;
+
+--If there is need to delete any column:
+
+ALTER TABLE table_name DROP COLUMN column_name;
+
+--If there is need to rename any column:
+
+ALTER TABLE table_name RENAME COLUMN column_name TO new_name;
+
+--If there is need to insert the data:
+
+INSERT INTO table_name(column_1, column_2) VALUES(value1, value2);
+
+
       
     
       
