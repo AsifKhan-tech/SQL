@@ -79,11 +79,25 @@
 --LIMIT 3; --It will only fetch 3 rows after sorting OFFSET=0
 
 
-SELECT player_name, player_nickname, player_team, auction_price_crores
-FROM ipl_players
-ORDER BY auction_price_crores DESC
-LIMIT 3 OFFSET 3; --It will first see for the OFFSET and skip them fetch according to limit
+--SELECT player_name, player_nickname, player_team, auction_price_crores
+--FROM ipl_players
+--ORDER BY auction_price_crores DESC
+--LIMIT 3 OFFSET 3; --It will first see for the OFFSET and skip them fetch according to limit
 
+-- MODIFYING DATA AT RUNTIME
+--SELECT 
+    --player_name, player_nickname, auction_price_crores
+    --(auction_price_crores * 100) AS auction_price_in_lakhs
+--FROM ipl_players;
+
+--SELECT
+    --player_name, player_nickname, auction_price_crores, (auction_price_crores + 2) AS new_auction_price
+--FROM ipl_players;
+
+--HOW CAN WE GET DISTINCT DATA FROM THE TABLE
+        -- SELECT DISTINCT player_role FROM ipl_players;
+
+--DQL: Data Query Language        
 
 -- DELETE FROM ipl_players
 -- WHERE player_id NOT IN (
