@@ -37,6 +37,10 @@
 -- SET is_available = FALSE, price = price + 10
 -- WHERE item_name = 'Chicken Burger';
 
+--DRY RUN(Before update & delete)
+-- SELECT * FROM canteen_menu
+-- WHERE item_name = 'Chicken Burger';
+
 -- DELETE FROM canteen_menu
 -- WHERE item_name = 'Lemonade';
 
