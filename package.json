@@ -10,7 +10,7 @@
     "start": "docker compose start",
     "stop": "docker compose stop",
     "dev": "./node index.js",
-    "sql": "docker exec -it learn_sql psql -U dev -d test_db"
+    "sql": "docker exec -it psql sql_class_pg -U postgres"
   },
   "keywords": [],
   "author": "",

@@ -1,0 +1,38 @@
+-- CREATE TABLE IF NOT EXISTS ipl_players (
+--     player_id SERIAL PRIMARY KEY,
+--     player_name VARCHAR(100) NOT NULL,
+--     player_team VARCHAR(50),
+
+--     player_role VARCHAR(50),
+--     Player_score INT CHECK(player_score > 0),
+--     Player_wickets_taken INT CHECK(Player_wickets_taken > 0),
+
+--     auction_price_crores INT
+-- );
+
+-- ALTER TABLE ipl_players
+-- ADD COLUMN player_nickname VARCHAR(50);
+
+
+-- INSERT INTO ipl_players (
+--     player_name, 
+--     player_team, 
+--     player_role, 
+--     Player_score, 
+--     Player_wickets_taken, 
+--     auction_price_crores, 
+--     player_nickname
+-- ) VALUES 
+-- ('Virat Kohli', 'RCB', 'Batter', 7263, 4, 15, 'King Kohli'),
+-- ('MS Dhoni', 'CSK', 'Wicketkeeper Batter', 5082, 1, 12, 'Thala'),
+-- ('Rohit Sharma', 'MI', 'Batter', 6211, 15, 16, 'Hitman'),
+-- ('Jasprit Bumrah', 'MI', 'Bowler', 57, 145, 12, 'Boom Boom'),
+-- ('Ravindra Jadeja', 'CSK', 'Allrounder', 2677, 152, 16, 'Jaddu'),
+-- ('Rashid Khan', 'GT', 'Bowling Allrounder', 443, 139, 15, 'Karamati Khan'),
+-- ('Hardik Pandya', 'MI', 'Allrounder', 2309, 53, 15, 'Kung Fu Pandya'),
+-- ('Suryakumar Yadav', 'MI', 'Batter', 3249, 1, 8, 'SKY'),
+-- ('Yuzvendra Chahal', 'RR', 'Bowler', 37, 187, 6, 'Yuzi'),
+-- ('KL Rahul', 'LSG', 'Wicketkeeper Batter', 4163, 1, 17, 'Kamaal Lajawab'),
+-- ('Mystery', NULL, 'Batter', 1, 1, 1.00, 'Googly');
+
+-- SELECT * FROM ipl_players;

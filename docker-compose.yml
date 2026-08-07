@@ -1,18 +1,16 @@
 services:
-  db:
-    image: postgres:18
-    container_name: learn_sql
-    restart: always
-    volumes:
-      - ./data/db:/var/lib/postgresql
+  database:
+    image: postgres
+    container_name: sql_class_pg
+
+    environment:
+      POSTGRES_PASSWORD: postgres
+
     ports:
       - 5432:5432
-    env_file:
-      - .env
 
-  # POSTGRES_DB=db_name
-  # POSTGRES_USER=user_name
-  # POSTGRES_PASSWORD=db_name
-  # These environment variables can be moved into .env file
-  # env_file:
-  #  - .env
+    volumes:
+      - pg_data:/var/lib/postgresql
+
+volumes:
+  pg_data:
