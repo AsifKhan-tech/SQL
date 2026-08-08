@@ -21,6 +21,36 @@
 --     ('Apple', 'Apple Watch SE', 'Austin', 40, 249.00, '2026-08-07'),
 --     ('Garmin', 'Forerunner 265', 'New York', 20, 449.99, '2026-08-07');
 
--- SELECT COUNT(*) AS total_rows FROM smart_watch_sales;
+-- SELECT * FROM smart_watch_sales;
+--SELECT COUNT(*) AS total_rows FROM smart_watch_sales; give count of all columns
 
-SELECT SUM(units_sold * price_per_unit) AS total_revenue FROM smart_watch_sales;
+-- SELECT SUM(units_sold * price_per_unit) AS total_revenue FROM smart_watch_sales;
+
+-- SELECT AVG(price_per_unit) AS avg_price_of_unit FROM smart_watch_sales; give the avg price of a unit
+
+-- SELECT MIN(price_per_unit) AS cheapest_price FROM smart_watch_sales;
+-- SELECT MAX(price_per_unit) AS expensive_watch FROM smart_watch_sales;
+
+--! Group By
+-- SELECT brand, SUM(units_sold) AS total_units_sold 
+-- FROM smart_watch_sales
+-- GROUP BY brand;
+
+-- SELECT brand, SUM(units_sold) AS total_units_sold 
+-- FROM smart_watch_sales
+-- GROUP BY brand
+-- ORDER BY total_units_sold DESC;
+
+-- SELECT brand, MIN(price_per_unit) AS total_units_sold 
+-- FROM smart_watch_sales
+-- GROUP BY brand;
+
+-- SELECT city, SUM(units_sold * price_per_unit) AS total_revenue_of_city
+-- FROM smart_watch_sales
+-- GROUP BY city
+-- ORDER BY total_revenue_of_city DESC;
+
+SELECT brand, city, SUM(units_sold) AS units
+FROM smart_watch_sales
+GROUP BY brand, city
+ORDER BY units DESC;
